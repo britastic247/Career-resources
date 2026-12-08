@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19",
+ "updated": "2026-11-24",
  "needGroups": [
   "Clothing & Household Items",
   "Crisis & Safety",
@@ -2864,6 +2864,72 @@
    "count": 1,
    "description": "",
    "website": "adecco.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": ""
+  },
+  "438": {
+   "name": "California Department of Veterans Affairs (CalVet)",
+   "slug": "california-department-of-veterans-affairs-calvet",
+   "count": 2,
+   "description": "",
+   "website": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": ""
+  },
+  "497": {
+   "name": "CA.gov",
+   "slug": "ca-gov",
+   "count": 1,
+   "description": "California State's website.",
+   "website": "www.ca.gov",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": ""
+  },
+  "498": {
+   "name": "CA Department of Health Care Access and Information",
+   "slug": "ca-department-of-health-care-access-and-information",
+   "count": 1,
+   "description": "",
+   "website": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": ""
+  },
+  "500": {
+   "name": "Upwardly Global",
+   "slug": "upwardly-global",
+   "count": 1,
+   "description": "",
+   "website": "www.upwardlyglobal.org",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": ""
+  },
+  "501": {
+   "name": "Cal Fire",
+   "slug": "cal-fire",
+   "count": 1,
+   "description": "",
+   "website": "osfm.fire.ca.gov",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": ""
+  },
+  "502": {
+   "name": "FinImpact",
+   "slug": "finimpact",
+   "count": 1,
+   "description": "",
+   "website": "finimpact.com",
    "phone": "",
    "email": "",
    "address": "",
@@ -18875,6 +18941,299 @@
    "referralNeeded": false,
    "faithBased": false,
    "checked": "11/19/2026",
+   "files": []
+  },
+  {
+   "id": 614,
+   "name": "CalVet Employment Benefits",
+   "orgId": "438",
+   "org": "California Department of Veterans Affairs (CalVet)",
+   "orgUrl": "",
+   "description": "A directory of employment support services provided by CalVet, as well as Federal, State, and County locations.\n\nPrograms can support:\n\n- Apprenticeship\n- Business ownership\n- Employment assistance\n- On-the-job training",
+   "website": "https://www.calvet.ca.gov/veteran-services-benefits/employment",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Jobs & Education"
+   ],
+   "services": [
+    "Jobs & Education"
+   ],
+   "populations": [
+    "Veterans"
+   ],
+   "careerTopics": [
+    "Applying to Jobs",
+    "Business Ownership",
+    "Find Jobs",
+    "Internships & Work Experience",
+    "Help Paying for Training & Education",
+    "Government Jobs"
+   ],
+   "locations": [
+    "California"
+   ],
+   "areas": [
+    "California (statewide)"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "11/24/2026",
+   "files": []
+  },
+  {
+   "id": 615,
+   "name": "Veteran Employment Benefits",
+   "orgId": "",
+   "org": "",
+   "orgUrl": "",
+   "description": "",
+   "website": "",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [],
+   "services": [],
+   "populations": [],
+   "careerTopics": [],
+   "locations": [],
+   "areas": [],
+   "online": false,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "",
+   "files": []
+  },
+  {
+   "id": 616,
+   "name": "Veteran Educational Benefits",
+   "orgId": "438",
+   "org": "California Department of Veterans Affairs (CalVet)",
+   "orgUrl": "",
+   "description": "Educational services for veterans that can assist with education and training programs:\n\n- Apprenticeships\n- On-the-job training\n- College degrees\n- Certificate programs\n- Flight training\n- Remote learning",
+   "website": "https://www.calvet.ca.gov/veteran-services-benefits/education",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Jobs & Education"
+   ],
+   "services": [
+    "Jobs & Education"
+   ],
+   "populations": [
+    "Veterans"
+   ],
+   "careerTopics": [
+    "Help Paying for Training & Education",
+    "School & Training",
+    "Internships & Work Experience"
+   ],
+   "locations": [
+    "California"
+   ],
+   "areas": [
+    "California (statewide)"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "11/24/2026",
+   "files": []
+  },
+  {
+   "id": 617,
+   "name": "California Business Services",
+   "orgId": "497",
+   "org": "CA.gov",
+   "orgUrl": "www.ca.gov",
+   "description": "A directory of business resources and services that provide information and support for:\n\n- Business licensing, permitting, verification\n- Business incentives\n- Find business resource centers\n- Filing complaints\n- Contractor information\n- Find unclaimed property\n- Find fairs\n- Doing business with CA State\n- Risk management\n- Business taxes\n- Business responsibilities (to workers, environment, taxes, etc.)\n- ...and more",
+   "website": "www.ca.gov/topics/businesses",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Jobs & Education"
+   ],
+   "services": [
+    "Jobs & Education"
+   ],
+   "populations": [
+    "Everyone"
+   ],
+   "careerTopics": [
+    "Business Ownership"
+   ],
+   "locations": [
+    "California"
+   ],
+   "areas": [
+    "California (statewide)"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "11/24/2026",
+   "files": []
+  },
+  {
+   "id": 618,
+   "name": "Health Care Education Financial Aid",
+   "orgId": "498",
+   "org": "CA Department of Health Care Access and Information",
+   "orgUrl": "",
+   "description": "Provides scholarships, loan repayments, and grants to students, graduates, and institutions providing direct patient care in areas of unmet need.",
+   "website": "hcai.ca.gov/workforce/financial-assistance",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Jobs & Education"
+   ],
+   "services": [
+    "Jobs & Education"
+   ],
+   "populations": [
+    "Adults"
+   ],
+   "careerTopics": [
+    "Help Paying for Training & Education"
+   ],
+   "locations": [
+    "California"
+   ],
+   "areas": [
+    "California (statewide)"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "11/24/2026",
+   "files": []
+  },
+  {
+   "id": 619,
+   "name": "Career Coaching for Immigrant Professionals",
+   "orgId": "500",
+   "org": "Upwardly Global",
+   "orgUrl": "www.upwardlyglobal.org",
+   "description": "Free program that helps immigrant, refugee, and asylee professionals rebuild their career in the U.S. Services included customized coaching, job-readiness training, networking opportunities. Coaches are available to meet in person or online for up to 12 months of the job search.\n\n- Identify the right career opportunities\n- Plan career pathway\n- Build a U.S. style resume\n- Prepare for interviews\n- Access free courses and certifications\n- Join networking events with U.S. employers",
+   "website": "www.upwardlyglobal.org/free-expert-coaching",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Jobs & Education"
+   ],
+   "services": [
+    "Jobs & Education"
+   ],
+   "populations": [
+    "Immigrants"
+   ],
+   "careerTopics": [
+    "Applying to Jobs",
+    "Find Jobs",
+    "Help Paying for Training & Education"
+   ],
+   "locations": [
+    "United States"
+   ],
+   "areas": [
+    "Nationwide"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "11/24/2026",
+   "files": []
+  },
+  {
+   "id": 620,
+   "name": "Fire Training in CA",
+   "orgId": "501",
+   "org": "Cal Fire",
+   "orgUrl": "osfm.fire.ca.gov",
+   "description": "Find information about a career in fire fighting, including the entire process of becoming a fire fighter and how to find training/education.",
+   "website": "osfm.fire.ca.gov/what-we-do/state-fire-training",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Jobs & Education"
+   ],
+   "services": [
+    "Jobs & Education"
+   ],
+   "populations": [
+    "Adults"
+   ],
+   "careerTopics": [
+    "Explore Careers"
+   ],
+   "locations": [
+    "California"
+   ],
+   "areas": [
+    "California (statewide)"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "11/24/2026",
+   "files": []
+  },
+  {
+   "id": 621,
+   "name": "Small Business Financing",
+   "orgId": "502",
+   "org": "FinImpact",
+   "orgUrl": "finimpact.com",
+   "description": "Find unbiased information about business loans and other financing options.",
+   "website": "finimpact.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Jobs & Education"
+   ],
+   "services": [
+    "Jobs & Education"
+   ],
+   "populations": [
+    "Adults"
+   ],
+   "careerTopics": [
+    "Business Ownership"
+   ],
+   "locations": [
+    "Anywhere"
+   ],
+   "areas": [
+    "Nationwide"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "11/24/2026",
    "files": []
   }
  ]
