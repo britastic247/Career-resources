@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-12-08",
  "needGroups": [
   "Clothing & Household Items",
   "Crisis & Safety",
@@ -1420,7 +1420,7 @@
   "272": {
    "name": "U.S. Department of Veterans Affairs (VA)",
    "slug": "u-s-department-of-veterans-affairs-va",
-   "count": 9,
+   "count": 10,
    "description": "Federal agency that provides health care, benefits, and job help for veterans.",
    "website": "www.va.gov",
    "phone": "**MyVA411 (main line):** (800)698-2411\n**Veterans Crisis Line:** Dial 988, then press 1",
@@ -2930,6 +2930,17 @@
    "count": 1,
    "description": "",
    "website": "finimpact.com",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": ""
+  },
+  "503": {
+   "name": "CA Department of Health Care Services",
+   "slug": "ca-department-of-health-care-services",
+   "count": 1,
+   "description": "",
+   "website": "https://www.dhcs.ca.gov/individuals/medi-cal-managed-care-health-plan-directory/",
    "phone": "",
    "email": "",
    "address": "",
@@ -19234,6 +19245,84 @@
    "referralNeeded": false,
    "faithBased": false,
    "checked": "11/24/2026",
+   "files": []
+  },
+  {
+   "id": 622,
+   "name": "Federal Benefits for Veterans, Dependents, Survivors, and Caregivers",
+   "orgId": "272",
+   "org": "U.S. Department of Veterans Affairs (VA)",
+   "orgUrl": "www.va.gov",
+   "description": "A 100 page packet with resources and information, including phone numbers and websites.\n\nResource categories include:\n\n- Healthcare\n- Emergency support\n- Non-healthcare benefits\n- Veteran readiness and employment\n- Pension\n- Education and training\n- Home Loans\n- Life insurance\n- Re-employment rights\n- Homeless assistant and prevention\n- Family members/survivors\n- Appeals, supplemental claims, reviews\n- Burial and memorial benefits\n- ...and more",
+   "website": "https://department.va.gov/wp-content/uploads/2026/09/2026-Federal-Benefits-for-Veterans-Dependents-and-Survivors_web.pdf",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Resource Directories"
+   ],
+   "services": [
+    "Resource Directory"
+   ],
+   "populations": [
+    "Veterans",
+    "Military Spouses"
+   ],
+   "careerTopics": [],
+   "locations": [
+    "National"
+   ],
+   "areas": [
+    "Nationwide"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "11/30/2026",
+   "files": [
+    {
+     "label": "PDF Handbook",
+     "url": "C:\\Users\\BrittanyGelbart\\OneDrive - NRCD\\AFWD - Brittany Gelbart\\Claude projects\\Career Resources Website\\Claude Additions\\Career-resources\\assets\\files\\resources\\2026-Federal-Benefits-for-Veterans-Dependents-and-Survivors.pdf"
+    }
+   ]
+  },
+  {
+   "id": 623,
+   "name": "Find local managed care health plans for Medi-Cal",
+   "orgId": "503",
+   "org": "CA Department of Health Care Services",
+   "orgUrl": "https://www.dhcs.ca.gov/individuals/medi-cal-managed-care-health-plan-directory/",
+   "description": "Find the insurance plans that are available in your county if you are on Medi-Cal.\n\nWhen you first qualify for Medi-Cal, you are covered under Medi-Cal Fee-for-Service. Depending on the county where you live, you may have to choose a health plan within 30 days. If you do not choose a health plan within 30 days, Medi-Cal will choose a health plan for you.\n\nIn some counties, you will be automatically enrolled in a health plan without having to select one. Please wait for your health plan “welcome packet” in the mail.\n\nIf you find multiple health plans listed, please explore each plan and choose the one that suits you and your family’s needs. You can enroll in a Medi-Cal health plan by phone. Call Medi-Cal Health Care Options (HCO) Monday – Friday, 8 a.m. to 6 p.m. at (800) 430-4263 (TTY: (800) 430-7077). Or enroll online on the [Health Care Option website](https://www.healthcareoptions.dhcs.ca.gov/).\n\nFor people with both Medicare and Medi-Cal, Medi-Medi Plans are available in certain counties for voluntary enrollment. Medi-Medi Plans are Medicare Advantage plans that combine Medicare and Medi-Cal benefits into one plan. For a list of Medi-Medi Plans by county, and to find out how to enroll, visit the [Medi-Medi Plan directory webpage](https://www.dhcs.ca.gov/providers-partners/medicare-medi-cal-plan-list/).",
+   "website": "https://www.dhcs.ca.gov/individuals/medi-cal-managed-care-health-plan-directory/",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Health & Dental",
+    "Mental Health"
+   ],
+   "services": [
+    "Physical Health & Dental",
+    "Mental Health"
+   ],
+   "populations": [
+    "Adults"
+   ],
+   "careerTopics": [],
+   "locations": [
+    "California"
+   ],
+   "areas": [
+    "California (statewide)"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "12/01/2026",
    "files": []
   }
  ]
