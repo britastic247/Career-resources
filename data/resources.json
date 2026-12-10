@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "needGroups": [
   "Clothing & Household Items",
   "Crisis & Safety",
@@ -705,7 +705,7 @@
   "99": {
    "name": "Social Security Administration",
    "slug": "social-security-administration",
-   "count": 4,
+   "count": 5,
    "description": "The federal agency for Social Security retirement, disability (SSI/SSDI), and Ticket to Work.",
    "website": "www.ssa.gov",
    "phone": "**Main:** (800)772-1213\n**TTY:** (800)325-0778",
@@ -19323,6 +19323,41 @@
    "referralNeeded": false,
    "faithBased": false,
    "checked": "12/01/2026",
+   "files": []
+  },
+  {
+   "id": 624,
+   "name": "Social Security Retirement Calculators",
+   "orgId": "99",
+   "org": "Social Security Administration",
+   "orgUrl": "www.ssa.gov",
+   "description": "A variety of online calculators to help with planning.\n\n**Calculate:**\n\n- Earnings test: How your earnings may impact retirement, spouse, or survivor benefit amounts if you work\n- Retirement age\n- The impact of early or late retirement on benefit amount\n- Benefits for spouses\n- Historical and future benefits (detailed)",
+   "website": "www.ssa.gov/benefits/calculators",
+   "phone": "",
+   "email": "",
+   "address": "",
+   "hours": "",
+   "needs": [
+    "Money & Benefits"
+   ],
+   "services": [
+    "Financial Support"
+   ],
+   "populations": [
+    "Aging & Disabilities"
+   ],
+   "careerTopics": [],
+   "locations": [
+    "National"
+   ],
+   "areas": [
+    "Nationwide"
+   ],
+   "online": true,
+   "incomeBased": false,
+   "referralNeeded": false,
+   "faithBased": false,
+   "checked": "12/10/2026",
    "files": []
   }
  ]
